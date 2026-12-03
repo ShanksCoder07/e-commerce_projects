@@ -23,8 +23,6 @@ const Nav = () => {
         setmenu(true)
       }} className={styles.hamburger} />
 
-
-
       <div className={`${styles.mobilemenu} ${menu ? styles.active : ""}`}> {/*this here i am declaring and using two classes mobilemenu and active but active class only activates when the usestate menu is true ,
         and it is true when the hamburger icon is clicked*/}
         <ul>
