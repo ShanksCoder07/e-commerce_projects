@@ -6,7 +6,7 @@ import { useState } from 'react'
 const Nav = () => {
 
   const navigate = useNavigate();
-  const [menu, setmenu] = useState(false)
+  const [menu, setmenu] = useState(false);
   return (
     <nav className={styles.navbar}>
 
