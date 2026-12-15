@@ -85,8 +85,6 @@
     transition: transform 0.2s ease-in;
 }
 
-
-
 .mobilemenu li:active {
     border: 1px solid rgba(118, 118, 118, 0.2);
     transform: scale(0.95);
