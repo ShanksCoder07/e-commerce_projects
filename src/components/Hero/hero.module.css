@@ -79,4 +79,6 @@ input::placeholder {
 
 }
 
-@media (min-width:778px) {}
+@media (max-width:778px) {
+
+}
