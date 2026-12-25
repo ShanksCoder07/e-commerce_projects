@@ -8,6 +8,11 @@
 
 }
 
+.dark{
+    color:white;
+    background-color: black;
+    padding: 1.5rem;
+}
 .navbar span {
     width: fit-content;
     transform: translateY(0) scale(1);

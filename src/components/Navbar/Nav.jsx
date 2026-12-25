@@ -3,12 +3,13 @@ import { RiRemixLine, RiShoppingBagLine, RiMenu2Line } from "react-icons/ri"
 import { useNavigate } from 'react-router-dom'
 import { useState } from 'react'
 
-const Nav = () => {
+const Nav = ({location}) => {
 
   const navigate = useNavigate();
   const [menu, setmenu] = useState(false);
+  const isdark = location === "/cart" ;
   return (
-    <nav className={styles.navbar}>
+    <nav className={`${styles.navbar} ${isdark ?styles.dark : ""}`}>
 
       <RiRemixLine />
       <div className={styles.tab}>
