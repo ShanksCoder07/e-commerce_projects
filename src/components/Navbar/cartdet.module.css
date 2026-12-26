@@ -34,7 +34,7 @@
 }
 
 .cartitem:hover {
-  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
 }
 
 .itemimg {
@@ -118,7 +118,7 @@
   border-top: 2px solid #1a1a1a;
   padding-top: 24px;
   max-width: 340px;
-  margin:0 auto;
+  margin: 0 auto;
 }
 
 .summaryrow {
@@ -171,4 +171,4 @@
 
 .continue:hover {
   background: #f5f5f5;
-}   
+}
