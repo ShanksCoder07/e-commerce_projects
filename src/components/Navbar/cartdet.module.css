@@ -110,6 +110,7 @@
   transition: background 0.15s;
 }
 
+
 .remove:hover {
   background: #fdecea;
 }
