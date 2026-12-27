@@ -48,9 +48,9 @@ const Section3 = () => {
 
 
           ))}
-          <button className={styles.right_btn} onClick={() => scroll("right")}>→</button>
+          
         </div>
-
+          <button className={styles.right_btn} onClick={() => scroll("right")}>→</button>
       </div>
       <h4>View All ---&gt;</h4>
     </div>
