@@ -4,6 +4,7 @@ import { useState, useRef } from 'react'
 import product from '../../data/product'
 const Section3 = () => {
 
+  
   const carouselRef = useRef(null);
   const scroll = (direction) => {
 
@@ -48,9 +49,9 @@ const Section3 = () => {
 
 
           ))}
-          
+
         </div>
-          <button className={styles.right_btn} onClick={() => scroll("right")}>→</button>
+        <button className={styles.right_btn} onClick={() => scroll("right")}>→</button>
       </div>
       <h4>View All ---&gt;</h4>
     </div>
