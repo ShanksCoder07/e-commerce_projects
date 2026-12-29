@@ -67,8 +67,15 @@ h3:hover { color: #000; }
   gap: 0.15rem;
   margin-bottom: 1.25rem;
 }
-.starFull { color: #f59e0b; font-size: 1.1rem; }
-.starEmpty { color: #ddd; font-size: 1.1rem; }
+
+.starFull {
+   color: #f59e0b; font-size: 1.1rem;
+}
+
+.starEmpty { 
+  color: #ddd; font-size: 1.1rem;
+}
+
 .ratingNum {
   margin-left: 0.4rem;
   font-size: 0.85rem;
