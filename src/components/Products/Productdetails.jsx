@@ -36,7 +36,6 @@ const Productdetails = () => {
             <span className={styles.ratingNum}>{products.rating}</span>
           </div>
 
-
           <div className={styles.price}>₹{products.price}</div>
 
           <div className={styles.actions}>
