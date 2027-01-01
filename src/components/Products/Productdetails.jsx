@@ -18,7 +18,6 @@ const Productdetails = () => {
   return (
     <div className={styles.carddetail}>
       <h3 onClick={() => navigate('/')}>← Back to products</h3>
-
       <div className={styles.content}>
         {/* Placeholder image area */}
         <div className={styles.imageWrapper}>
